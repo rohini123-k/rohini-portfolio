@@ -1,0 +1,177 @@
+{
+ "name": "Rohini Kothalkar",
+ "role": "Software Developer",
+ "email": "rohinikothalkar26@outlook.com",
+ "github": "https://github.com/rohini123-k/",
+ "linkedin": "https://linkedin.com/in/rohini-kothalkar-b8469b394",
+ "resume": "resume/Rohini_Kothalkar_Resume.pdf",
+ "intro": "I am a Software Developer with 1 year of professional experience in building responsive web applications, developing REST APIs and working with modern frontend and backend technologies. I enjoy solving real-world problems and building scalable, user-friendly applications.",
+ "about": "I’m a full stack developer working with React.js, Node.js, Express.js and PostgreSQL. My work covers REST APIs, database management, debugging and responsive web development.",
+ "skills": {
+  "Frontend": [
+   "React.js",
+   "JavaScript",
+   "HTML5",
+   "CSS3",
+   "Tailwind CSS",
+   "React Router",
+   "Vite"
+  ],
+  "Backend": [
+   "Node.js",
+   "Express.js",
+   "REST APIs",
+   "JWT Authentication"
+  ],
+  "Database": [
+   "PostgreSQL",
+   "MongoDB",
+   "MySQL",
+   "Prisma"
+  ],
+  "Tools": [
+   "Git",
+   "GitHub",
+   "Postman",
+   "VS Code",
+   "Docker"
+  ],
+  "Also": [
+   "Java",
+   "Python",
+   "Bootstrap",
+   "Firebase",
+   "DSA",
+   "OOP",
+   "Agile & Scrum"
+  ]
+ },
+ "projects": [
+  {
+   "title": "Kinara – Handmade Products Marketplace",
+   "role": "Full Stack Developer",
+   "desc": "A full-stack marketplace for handmade products, with product listings, cart and order management.",
+   "tech": [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL"
+   ],
+   "points": [
+    "Product listings",
+    "Shopping cart",
+    "Order management"
+   ],
+   "img": "project3.webp",
+   "repo": "https://github.com/lahanepriya05-coder/Handmade-Products-Marketplace-App-",
+   "demo": ""
+  },
+  {
+   "title": "SETU – Certificate Management System",
+   "role": "",
+   "desc": "Certificate application workflows with wallet payments and receipts.",
+   "tech": [
+    "React.js",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "REST APIs"
+   ],
+   "points": [
+    "Developed certificate application workflows",
+    "Worked on Wallet and Postpaid user flows",
+    "Implemented multiple certificate forms and validations",
+    "Worked on REST API integration, wallet payments, receipt generation, draft management, token allocation and queue management"
+   ],
+   "img": "project1.webp",
+   "repo": "",
+   "demo": ""
+  },
+  {
+   "title": "Face Gallery QR Platform",
+   "role": "Frontend Developer",
+   "desc": "Responsive admin dashboards for Photographer Management, Team Management and Pricing Plans.",
+   "tech": [
+    "React.js",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Vite",
+    "Git"
+   ],
+   "points": [
+    "Profile photo uploads",
+    "Role-based routing",
+    "REST API integration"
+   ],
+   "img": "project1.webp",
+   "repo": "",
+   "demo": ""
+  },
+  {
+   "title": "Personal Finance Manager",
+   "role": "",
+   "desc": "A web application for tracking income, expenses and savings, with monthly reports and budget alerts.",
+   "tech": [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+   ],
+   "points": [],
+   "img": "project2.webp",
+   "repo": "https://github.com/rohini123-k/Finance-Tracker-app",
+   "demo": ""
+  }
+ ],
+ "experience": [
+  {
+   "title": "Software Developer, JMK Infosoft Solutions Ltd.",
+   "when": "June 2026 – December 2026",
+   "kind": "Full-time",
+   "points": [
+    "Developed and maintained full-stack web applications using React.js, Node.js and Express.js",
+    "Implemented REST APIs, PostgreSQL database operations, debugging and new application features"
+   ]
+  },
+  {
+   "title": "Software Developer Intern, JMK Infosoft Solutions Ltd.",
+   "when": "June 2025 – November 2025",
+   "kind": "Internship",
+   "points": [
+    "Contributed to frontend and backend development of real-world web applications",
+    "Developed REST APIs, integrated services and worked with PostgreSQL databases"
+   ]
+  },
+  {
+   "title": "Industrial Training Intern, Enovation LAB LLP",
+   "when": "",
+   "kind": "Internship",
+   "points": []
+  }
+ ],
+ "education": [
+  {
+   "title": "B.Tech, Electronics and Computer Engineering",
+   "when": "2022 – 2026, CGPA 7.4/10",
+   "points": [
+    "MGM’s Jawaharlal Nehru Engineering College, Chhatrapati Sambhajinagar"
+   ]
+  },
+  {
+   "title": "Diploma, Computer Science Engineering",
+   "when": "2019 – 2022, 73.60%",
+   "points": [
+    "Government Polytechnic College, Khamgaon"
+   ]
+  }
+ ],
+ "certifications": [
+  "Python Training",
+  "C++ Training",
+  "IoT Industrial Training",
+  "Soft Skills Course",
+  "State-Level Online Quiz Competition"
+ ]
+}
